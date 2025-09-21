@@ -1,0 +1,2 @@
+# RustHFTbot
+Rust bot
